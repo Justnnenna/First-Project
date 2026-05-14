@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenTask | Premium Todo Experience</title>
+    <meta name="description" content="A minimalist, high-performance todo application with persistent storage and a premium glassmorphism design.">
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <i data-lucide="check-circle" class="logo-icon"></i>
+                <h1>ZenTask</h1>
+            </div>
+            <p class="subtitle">Focus on what matters most.</p>
+        </header>
+
+        <section class="todo-input-section">
+            <form id="todo-form" class="glass-card">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off">
+                <button type="submit" id="add-btn" aria-label="Add Todo">
+                    <i data-lucide="plus"></i>
+                </button>
+            </form>
+        </section>
+
+        <section class="todo-list-section">
+            <div class="filter-controls glass-card">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="todo-list" class="todo-list">
+                <!-- Todos will be injected here -->
+            </ul>
+
+            <div class="todo-stats glass-card" id="todo-stats">
+                <span id="items-left">0 items left</span>
+                <button id="clear-completed" class="text-btn">Clear Completed</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2024 ZenTask. Built with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
